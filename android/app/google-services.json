@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "904209071338",
+    "project_id": "digikarar-2d88a",
+    "storage_bucket": "digikarar-2d88a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:904209071338:android:bb30297926008591da2b93",
+        "android_client_info": {
+          "package_name": "com.digikarar.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcxe5MUKTdENA4qHsZi0Cj3kEOXh9vhJ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
